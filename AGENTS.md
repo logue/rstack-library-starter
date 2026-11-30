@@ -239,7 +239,7 @@ Example:
 
 ## Git & PR Rules
 
-- Commit messages follow **Conventional Commits**:
+- Commit messages follow [**Conventional Commits**](https://www.conventionalcommits.org/):
   ```
   feat(auth): add JWT refresh token rotation
   fix(api): handle 429 rate limit with exponential backoff

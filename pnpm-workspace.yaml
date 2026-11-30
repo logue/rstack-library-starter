@@ -19,7 +19,18 @@ overrides:
 skills:
   dirs:
     - .agents
+    - .claude
 
 permissions:
+  '@rspress/core':
+    skills:
+      [
+        rspress-best-practices,
+        rspress-custom-theme,
+        rspress-description-generator,
+        rspress-docs-generator
+      ]
+  rstack:
+    skills: true
   taze:
     skills: true
