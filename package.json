@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
   "name": "rstack-library-starter",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "private": true,
   "description": "Rstack Library Starter Template",
   "keywords": [],
@@ -62,11 +62,11 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@rsbuild/plugin-sass": "^2.0.1",
+    "@rsbuild/plugin-sass": "^2.1.0",
     "@rsbuild/plugin-type-check": "^1.6.1",
     "@rsdoctor/agent-cli": "^0.1.2",
     "@rsdoctor/core": "^2.0.4",
-    "@rspress/core": "^2.1.5",
+    "@rspress/core": "^2.1.6",
     "@tsconfig/node-lts": "^26.0.1",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
@@ -83,7 +83,7 @@
     "taze": "^21.3.0",
     "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=22",
     "pnpm": ">=12.19"
