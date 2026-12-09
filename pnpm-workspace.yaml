@@ -9,7 +9,7 @@ allowBuilds:
   unrs-resolver: true
 
 overrides:
-  minimatch: '>=11.0.10'
+  minimatch: '>=11.0.11'
 
 # If you use rust, comment out bellow:
 # cargo:
@@ -23,13 +23,7 @@ skills:
 
 permissions:
   '@rspress/core':
-    skills:
-      [
-        rspress-best-practices,
-        rspress-custom-theme,
-        rspress-description-generator,
-        rspress-docs-generator
-      ]
+    skills: [rspress-best-practices, rspress-description-generator, rspress-docs-generator]
   rstack:
     skills: true
   taze:

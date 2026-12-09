@@ -91,6 +91,19 @@ const IGNORE_PATTERNS = [
   '**/node_modules/**'
 ];
 
+const TSCONFIG_PATHS = [
+  // for runtime node
+  './tsconfig.node.json',
+  // for demo / playground app
+  './tsconfig.rsbuild.json',
+  // for library build
+  './tsconfig.rslib.json',
+  // for docs build
+  './tsconfig.rspress.json',
+  // for testing
+  './tsconfig.rstest.json'
+];
+
 const APP_FILES = ['**/*.{ts,mts,tsx,js,mjs,jsx,json,jsonc,vue,astro,svelte}'];
 const TEST_FILES = ['**/*.{test,spec}.{ts,mts,tsx,js,mjs,jsx}'];
 
@@ -291,13 +304,7 @@ define.lint(
           ...globals.nodeBuiltin
         },
         parserOptions: {
-          project: [
-            './tsconfig.node.json',
-            './tsconfig.rsbuild.json',
-            './tsconfig.rslib.json',
-            './tsconfig.rspress.json',
-            './tsconfig.rstest.json'
-          ]
+          project: TSCONFIG_PATHS
         }
       }
     },
@@ -399,13 +406,7 @@ define.lint(
       settings: {
         'import/resolver': {
           typescript: {
-            project: [
-              './tsconfig.node.json',
-              './tsconfig.rsbuild.json',
-              './tsconfig.rspress.json',
-              './tsconfig.rslib.json',
-              './tsconfig.rstest.json'
-            ]
+            project: TSCONFIG_PATHS
           }
         }
       }
