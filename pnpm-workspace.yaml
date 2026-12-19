@@ -5,22 +5,11 @@ lockfile:
 # Version selection is delegated to package.json constraints.
 minimumReleaseAge: 0
 
-allowBuilds:
-  unrs-resolver: true
-
-overrides:
-  minimatch: '>=11.0.11'
-
 # If you use rust, comment out bellow:
 # cargo:
 #  enabled: true
 
 # Agent skills
-skills:
-  dirs:
-    - .agents
-    - .claude
-
 permissions:
   '@rspress/core':
     skills: [rspress-best-practices, rspress-description-generator, rspress-docs-generator]
