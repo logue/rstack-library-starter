@@ -33,6 +33,7 @@ const packageJson = JSON.parse(readFileSync('./package.json', 'utf-8')) as {
   author: {
     name: string;
     email: string;
+    url: string;
   };
   license: string;
   version: string;
@@ -234,8 +235,16 @@ define.doc({
         icon: 'github',
         mode: 'link',
         content: packageJson.homepage
+      },
+      {
+        icon: 'npm',
+        mode: 'link',
+        content: `https://www.npmjs.com/package/${packageJson.name}`
       }
-    ]
+    ],
+    footer: {
+      message: `<p>&copy; 2026 by <a href="${packageJson.author.url}">${packageJson.author.name}</a></p>`
+    }
   },
   builderConfig: { plugins: [pluginSass()] },
   globalStyles: path.join(__dirname, 'theme/index.scss'),
