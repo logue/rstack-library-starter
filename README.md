@@ -103,5 +103,5 @@ When using this template, follow the checklist to update your info properly.
 
 ## License
 
-©2026 by Logue.
+©2026-2027 by Logue.
 Licensed under the [MIT License](LICENSE).

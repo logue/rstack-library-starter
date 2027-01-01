@@ -1,5 +1,13 @@
 import { squared } from '@/';
 
+/**
+ * Get an element by selector and ensure it is of the expected type.
+ * @param selector - The CSS selector to query the element.
+ * @param ctor - The constructor of the expected HTMLElement type.
+ * @param parent - The parent node to query within (default is document).
+ * @returns The found element of the expected type.
+ * @throws Error if the element is not found or is not of the expected type.
+ */
 const getElement = <T extends HTMLElement>(
   selector: string,
   ctor: abstract new (...arguments_: never[]) => T,
